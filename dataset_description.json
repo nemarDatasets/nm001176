@@ -1,0 +1,31 @@
+{
+  "Name": "The Dry Truth: Hair-Wetting Improves Dry Electrode EEG Signal Quality",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Huang, Yingqi",
+    "Michela, Abele",
+    "Férat, Victor",
+    "Colangelo, Cristina",
+    "Senziani, Kishen",
+    "Castonguay, Laurence",
+    "Vulliémoz, Serge",
+    "Ros, Tomas"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.23602729",
+      "URL": "https://zenodo.org/records/23602729"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.64898/2026.09.21.753100",
+    "https://zenodo.org/records/23602729"
+  ],
+  "EthicsApprovals": [
+    "All participants provided informed consent in accordance with the Declaration of Helsinki, and the study was approved by the institutional ethics committee."
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
