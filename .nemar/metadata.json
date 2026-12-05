@@ -1,0 +1,137 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Huang, Yingqi": {
+      "orcid": "0009-0000-1276-7469",
+      "affiliations": [
+        {
+          "name": "University of Geneva"
+        },
+        {
+          "name": "Centre d'Imagerie BioMedicale"
+        }
+      ]
+    },
+    "Michela, Abele": {
+      "orcid": "0000-0001-8471-9562",
+      "affiliations": [
+        {
+          "name": "Swiss Police Institute, Neuchâtel, Switzerland"
+        }
+      ]
+    },
+    "Férat, Victor": {
+      "orcid": "0000-0003-1952-7657",
+      "affiliations": [
+        {
+          "name": "Fondation Campus Biotech"
+        }
+      ]
+    },
+    "Colangelo, Cristina": {
+      "orcid": "0009-0004-7974-5124",
+      "affiliations": [
+        {
+          "name": "University of Geneva"
+        },
+        {
+          "name": "Centre d'Imagerie BioMedicale"
+        }
+      ]
+    },
+    "Senziani, Kishen": {
+      "orcid": "0000-0003-2051-4562",
+      "affiliations": [
+        {
+          "name": "University of Geneva"
+        }
+      ]
+    },
+    "Castonguay, Laurence": {
+      "orcid": "0009-0005-9098-4254",
+      "affiliations": [
+        {
+          "name": "Department of Psychology, University of Montreal, Montreal, Canada"
+        }
+      ]
+    },
+    "Vulliémoz, Serge": {},
+    "Ros, Tomas": {
+      "orcid": "0000-0001-6952-0459",
+      "affiliations": [
+        {
+          "name": "University of Geneva"
+        },
+        {
+          "name": "Centre d'Imagerie BioMedicale"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.23602729",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.64898/2026.09.21.753100",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001176",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001176",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "The Dry Truth: Hair-Wetting Improves Dry Electrode EEG Signal Quality",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "1.57 GB (133 files)"
+  ],
+  "formats": [
+    ".edf",
+    ".json",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "Resting-state EEG recordings from 22 healthy adults aged 18-30 years, collected to test whether wetting the hair with tap water improves dry-electrode EEG signal quality. Each participant was recorded under three conditions: dry electrodes, dry electrodes on wetted hair, and conventional gel-based electrodes. Each condition included eyes-open and eyes-closed resting-state recordings, with electrode impedance measured before and after each recording.",
+  "methods_description": "Each participant completed three conditions in a fixed order (dry, wet, gel), with about five minutes of eyes-open and five minutes of eyes-closed resting EEG per condition. Data were sampled at 500 Hz and stored as EDF files. Electrode impedance was checked before and after each recording.",
+  "keywords": [
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "dry electrodes"
+    },
+    {
+      "term": "signal quality"
+    },
+    {
+      "term": "resting state"
+    },
+    {
+      "term": "hair wetting"
+    },
+    {
+      "term": "electrode impedance"
+    }
+  ],
+  "source_hash": "2ce86f11bb739e22bc52163eb92b4dbb1cab9fb97b00bedc95415cb5a166066b"
+}
