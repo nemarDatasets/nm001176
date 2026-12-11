@@ -10,7 +10,7 @@ This BIDS dataset contains 132 recordings (132 EDF) from 22 subject labels, 11.0
 
 ## Citation and contact
 
-Huang, Yingqi, Michela, Abele, Férat, Victor, Colangelo, Cristina, Senziani, Kishen, Castonguay, Laurence, Vulliémoz, Serge, Ros, Tomas. "The Dry Truth: Hair-Wetting Improves Dry Electrode EEG Signal Quality". https://zenodo.org/records/23602729. This deposit is a signal-identical BIDS conversion of that release.
+Huang, Yingqi, Michela, Abele, Férat, Victor, Colangelo, Cristina, Senziani, Kishen, Castonguay, Laurence, Vulliémoz, Serge, Ros, Tomas. "The Dry Truth: Hair-Wetting Improves Dry Electrode EEG Signal Quality". https://zenodo.org/records/23602729.
 
 ## Source
 Upstream record: The Dry Truth: Hair-Wetting Improves Dry Electrode EEG Signal Quality, https://doi.org/10.5281/zenodo.23602729 (CC-BY-4.0), retrieved 2026-12-05.
@@ -26,7 +26,7 @@ Files of the upstream record that are not recordings are not part of this deposi
 
 ## Conversion
 
-Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 500.0 Hz.
+Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars retaining the source signal values. Sidecar sampling frequency: 500.0 Hz.
 
 ## Licence and ethics status (2026-12-05)
 
@@ -35,4 +35,4 @@ Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering 
 
 ## At a glance
 
-- 22 participant(s); 132 EEG recording(s); task(s): restec, resteo; device (sidecar): n/a; sampling 500.0 Hz (conversion is signal-identical; details in Conversion above).
+- 22 participant(s); 132 EEG recording(s); task(s): restec, resteo; device (sidecar): n/a; sampling 500.0 Hz (conversion is unmodified; details in Conversion above).

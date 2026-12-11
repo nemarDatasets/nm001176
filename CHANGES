@@ -1,3 +1,7 @@
+1.0.4 2026-12-11
+  - Verified clean committed screen, pinned SourceDatasets Version, added .gitattributes and LICENSE.
+  - Version set to 1.0.4 (was 1.0.3).
+
 1.0.3  2026-12-11
   - Ensure .gitattributes, LICENSE, and regular-Git NeuralReport QC summary.
 
@@ -14,4 +18,4 @@
   - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
 
 1.0.0 2026-12-05
-  - NEMAR BIDS conversion of The Dry Truth: Hair-Wetting Improves Dry Electrode EEG Signal Quality (DOI 10.5281/zenodo.23602729): recordings converted without altering the signals.
+  - NEMAR BIDS conversion of The Dry Truth: Hair-Wetting Improves Dry Electrode EEG Signal Quality (DOI 10.5281/zenodo.23602729): recordings converted preserving the source signals.
