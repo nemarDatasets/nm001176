@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The Dry Truth: Hair-Wetting Improves Dry Electrode EEG Signal Quality",
-  "description": "Resting-state EEG recordings from 22 healthy adults aged 18-30 years, collected to test whether wetting the hair with tap water improves dry-electrode EEG signal quality. Each participant was recorded under three conditions (dry, wet, and conventional gel-based electrodes), with about five minutes each of eyes-open and eyes-closed rest per condition. Electrode impedance measurements before and after each recording are included.",
-  "methods_description": "Each participant completed three conditions in a fixed order: dry electrodes with no preparation, dry electrodes after thoroughly wetting the hair with tap water and no conductive gel, and gel-based electrodes after drying the hair. Each condition included about five minutes of eyes-open and five minutes of eyes-closed resting EEG. Impedance was checked before and after each recording. Recordings were sampled at 500 Hz. The EEGLAB versions were band-pass filtered at 0.5-45 Hz and downsampled to 250 Hz.",
+  "description": "Resting-state EEG recordings from 22 healthy adults (18–30 years) collected to test whether wetting the hair with tap water improves dry-electrode EEG signal quality. Each participant was recorded under three conditions (dry, wet, and conventional gel electrodes), with about five minutes of eyes-open and five minutes of eyes-closed rest per condition. Electrode impedance measurements are included.",
+  "methods_description": "Each participant completed three recording conditions in a fixed order: dry electrodes without preparation, dry electrodes after wetting the hair with tap water, and gel-based electrodes after drying the hair. Each condition comprised about 5 minutes of eyes-open and 5 minutes of eyes-closed rest. Impedance was checked before and after each recording. EDF files were sampled at 500 Hz.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -85,16 +85,16 @@
       "term": "dry electrodes"
     },
     {
-      "term": "resting state"
-    },
-    {
       "term": "signal quality"
     },
     {
-      "term": "electrode impedance"
+      "term": "resting state"
     },
     {
       "term": "hair wetting"
+    },
+    {
+      "term": "electrode impedance"
     }
   ],
   "related_identifiers": [
@@ -129,9 +129,11 @@
   ],
   "formats": [
     ".edf",
+    ".html",
     ".json",
+    ".md",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "dc3ffd0c0b6ba21bb024d62f25d33483f6269369f373581f37d6aaf98ca87087"
+  "source_hash": "05ac43ae9c790128323d4b703abdb823566e40d6b74128308d58864a6ed73c9d"
 }
