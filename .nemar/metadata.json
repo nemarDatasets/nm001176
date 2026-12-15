@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The Dry Truth: Hair-Wetting Improves Dry Electrode EEG Signal Quality",
-  "description": "Resting-state EEG recordings from 22 healthy adults (18–30 years) collected to test whether wetting the hair with tap water improves dry-electrode EEG signal quality. Each participant was recorded under three conditions: dry electrodes, dry electrodes on wetted hair, and conventional gel electrodes. Each condition included about five minutes of eyes-open and five minutes of eyes-closed rest, with impedance measurements before and after each recording.",
-  "methods_description": "Each participant completed three conditions in fixed order (dry, wet, gel), with about 5 minutes of eyes-open and 5 minutes of eyes-closed resting-state EEG per condition. Electrode impedance was checked before and after each recording. This deposit contains the original EEG recordings as unmodified EDF files sampled at 500 Hz (no filtering, resampling or channel removal; only header date, patient and recording fields were anonymised). The filtered (0.5–45 Hz) and downsampled (250 Hz) EEGLAB SET files described in the upstream record are not part of this deposit.",
+  "description": "Resting-state EEG recordings from 22 healthy adults aged 18–30 years, collected to test whether wetting the hair with tap water improves dry-electrode EEG signal quality. Each participant was recorded under three conditions: dry electrodes, dry electrodes on wetted hair, and conventional gel-based electrodes. Each condition included about five minutes of eyes-open and five minutes of eyes-closed rest, with electrode impedance measured before and after each recording.",
+  "methods_description": "Each participant completed three conditions in a fixed order: dry electrodes without preparation, dry electrodes after wetting the hair with tap water (no gel), and gel-based electrodes after drying the hair. Each condition had about 5 minutes of eyes-open and 5 minutes of eyes-closed resting-state EEG, recorded at 500 Hz. Impedance was checked before and after each recording.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -85,16 +85,16 @@
       "term": "dry electrodes"
     },
     {
-      "term": "resting state"
-    },
-    {
       "term": "signal quality"
     },
     {
-      "term": "electrode impedance"
+      "term": "resting state"
     },
     {
       "term": "hair wetting"
+    },
+    {
+      "term": "electrode impedance"
     }
   ],
   "related_identifiers": [
@@ -106,7 +106,7 @@
     {
       "identifier": "10.64898/2026.09.21.753100",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001176",
@@ -135,5 +135,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "c94761e9f60f100771ec068d65896140947204e11187401569ab2e52fff796ef"
+  "source_hash": "7b5035e720eafd5807eb4c08cdf30e38dd565418484b6de4d0296bd4e003ea9a"
 }
