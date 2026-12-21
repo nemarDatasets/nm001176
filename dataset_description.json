@@ -27,6 +27,6 @@
   "EthicsApprovals": [
     "All participants provided informed consent in accordance with the Declaration of Helsinki, and the study was approved by the institutional ethics committee."
   ],
-  "Version": "1.0.5",
+  "Version": "1.0.6",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
 }
