@@ -1,0 +1,21 @@
+{
+  "TaskName": "resteo",
+  "Manufacturer": "n/a",
+  "PowerLineFrequency": "n/a",
+  "SamplingFrequency": 500.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 300.998,
+  "RecordingType": "continuous",
+  "EEGReference": "n/a",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "based on the extended 10/20 system",
+  "EEGChannelCount": 63,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "CapManufacturer": "ANT Neuro",
+  "CapManufacturersModelName": "Waveguard original",
+  "TaskDescription": "Eyes-open resting state, about 5 minutes; conventional gel electrodes after drying the hair."
+}

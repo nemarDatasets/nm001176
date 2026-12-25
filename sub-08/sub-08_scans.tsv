@@ -1,7 +1,7 @@
 filename	acq_time
-eeg/sub-08_task-restec_eeg.edf	n/a
-eeg/sub-08_task-restec_run-2_eeg.edf	n/a
-eeg/sub-08_task-restec_run-3_eeg.edf	n/a
-eeg/sub-08_task-resteo_eeg.edf	n/a
-eeg/sub-08_task-resteo_run-2_eeg.edf	n/a
-eeg/sub-08_task-resteo_run-3_eeg.edf	n/a
+eeg/sub-08_task-restec_acq-dry_eeg.edf	n/a
+eeg/sub-08_task-restec_acq-gel_eeg.edf	n/a
+eeg/sub-08_task-restec_acq-wet_eeg.edf	n/a
+eeg/sub-08_task-resteo_acq-dry_eeg.edf	n/a
+eeg/sub-08_task-resteo_acq-gel_eeg.edf	n/a
+eeg/sub-08_task-resteo_acq-wet_eeg.edf	n/a

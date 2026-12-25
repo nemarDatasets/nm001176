@@ -1,0 +1,21 @@
+{
+  "TaskName": "restec",
+  "Manufacturer": "n/a",
+  "PowerLineFrequency": "n/a",
+  "SamplingFrequency": 500.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 300.998,
+  "RecordingType": "continuous",
+  "EEGReference": "ear-linked",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "based on the extended 10/20 system",
+  "EEGChannelCount": 32,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "CapManufacturer": "ANT Neuro",
+  "CapManufacturersModelName": "Waveguard touch",
+  "TaskDescription": "Eyes-closed resting state, about 5 minutes; dry electrodes after wetting the hair with tap water, without conductive gel."
+}

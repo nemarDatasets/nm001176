@@ -6,11 +6,11 @@
   "Authors": [
     "Huang, Yingqi",
     "Michela, Abele",
-    "F\u00e9rat, Victor",
+    "Férat, Victor",
     "Colangelo, Cristina",
     "Senziani, Kishen",
     "Castonguay, Laurence",
-    "Vulli\u00e9moz, Serge",
+    "Vulliémoz, Serge",
     "Ros, Tomas"
   ],
   "SourceDatasets": [
@@ -27,6 +27,6 @@
   "EthicsApprovals": [
     "All participants provided informed consent in accordance with the Declaration of Helsinki, and the study was approved by the institutional ethics committee."
   ],
-  "Version": "1.0.6",
+  "Version": "1.0.7",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
 }

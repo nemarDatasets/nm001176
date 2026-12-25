@@ -4,26 +4,33 @@
 
 This BIDS EEG deposit contains 132 original, unmodified EDF EEG recordings from 22 participants (`sub-01` through `sub-22`). The recordings use the `restec` and `resteo` tasks and have a sampling frequency of 500 Hz (500.0 Hz). Their total duration is 11.024167 hours (11.02 hours).
 
-The recordings have two per-recording channel-count configurations, EEG only:
+The `acq-` label is the electrode condition, as named in the source filenames:
 
-- 32 channels in 88 recordings.
-- 63 channels in 44 recordings.
+| Label | Condition | Cap | EEG channels | Recordings |
+| --- | --- | --- | --- | --- |
+| `acq-dry` | Dry electrodes without additional preparation | ANT Neuro Waveguard touch | 32 | 44 |
+| `acq-wet` | Dry electrodes after wetting the hair with tap water, without conductive gel | ANT Neuro Waveguard touch | 32 | 44 |
+| `acq-gel` | Conventional gel electrodes after drying the hair | ANT Neuro Waveguard original | 63 | 44 |
 
-All 132 EDF files contain the EDF+ annotation string `BAD_ACQ_SKIP`. The EDF patient and recording fields are anonymised.
+`task-resteo` is eyes open and `task-restec` is eyes closed. The 32-channel configuration covers 88 recordings and the 63-channel configuration covers 44 recordings; all channels are EEG. The preprint describes the gel cap as having 64 electrodes; the source EDF files contain 63 EEG channels. The preprint reports an ear-linked reference for the dry and wet conditions and does not state the reference for the gel condition.
 
-The original EDF recordings are included here without filtering, resampling, or channel removal. This BIDS deposit does not include EEGLAB `.set` files; any 250 Hz downsampled `.set` derivatives available from the Zenodo record are not included here.
+The EDF+ annotation `BAD_ACQ_SKIP` is present in 129 of the 132 EDF files, and those 129 recordings have an `*_events.tsv` file. The EDF patient and recording fields are anonymised in the source files.
+
+## What was converted
+
+The 132 EDF files are byte-identical to the 132 `*_raw.edf` files of the source release, without filtering, resampling, or channel removal. The release also holds 132 EEGLAB `.set` files (band-pass filtered between 0.5 and 45 Hz and downsampled to 250 Hz) and 264 electrode impedance JSON files; these are not included here.
 
 Each participant completed resting-state EEG recordings (approximately 5 minutes eyes-open `resteo` and 5 minutes eyes-closed `restec` per condition) across three conditions in a fixed order: dry electrodes without additional preparation (`dry`), dry electrodes after wetting the hair with tap water without conductive gel (`wet`), and conventional gel-based electrodes after drying the hair (`gel`). Electrode impedance was checked before and after each recording.
 
 ## Ethics and license
 
-Participants provided informed consent in accordance with the Declaration of Helsinki, and the study was approved by the institutional ethics committee.
+The associated preprint (Participants section) states: "All participants provided informed consent in accordance with the Declaration of Helsinki, and the study was approved by the institutional ethics committee."
 
 This dataset is released under the CC-BY-4.0 license. See [LICENSE](LICENSE).
 
-## Citation and source
+## Source
 
-The source record is [The Dry Truth: Hair-Wetting Improves Dry Electrode EEG Signal Quality](https://zenodo.org/records/23602729), DOI [10.5281/zenodo.23602729](https://doi.org/10.5281/zenodo.23602729).
+The source record is [The Dry Truth: Hair-Wetting Improves Dry Electrode EEG Signal Quality](https://zenodo.org/records/23602729), version 1, DOI [10.5281/zenodo.23602729](https://doi.org/10.5281/zenodo.23602729).
 
 The associated preprint is available at DOI [10.64898/2026.09.21.753100](https://doi.org/10.64898/2026.09.21.753100) (bioRxiv, 2026).
 
@@ -61,4 +68,4 @@ The associated preprint is available at DOI [10.64898/2026.09.21.753100](https:/
         └── *_events.json      (where present)
 ```
 
-Each subject directory contains one `sub-*_scans.tsv` file. The `eeg/` files are organized by the `restec` and `resteo` task labels and their recorded runs.
+Each subject directory contains one `sub-*_scans.tsv` file. The `eeg/` files are organized by task (`restec`, `resteo`) and electrode condition (`acq-dry`, `acq-wet`, `acq-gel`).

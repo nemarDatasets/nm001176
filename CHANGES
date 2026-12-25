@@ -1,3 +1,9 @@
+1.0.7	2026-12-25
+  - Replaced the run numbering with the source electrode-condition labels (acq-dry, acq-wet, acq-gel) in file names and scans.tsv, matched to the source EDF files by checksum. EDF contents are unchanged.
+  - Added cap model, task description and, for dry and wet recordings, the ear-linked reference to the EEG sidecars, from the associated preprint.
+  - README: added the condition key, conversion scope, Source section and quoted ethics statement; corrected the count of files with the BAD_ACQ_SKIP annotation.
+  - Regenerated the quality-control report for the new file names.
+
 1.0.6	2026-12-21
   - Renamed the root readme to README.md and rewrote it with the verified dataset facts, including the 32-channel/63-channel recording breakdown.
   - Added the NeuralReport QC files under derivatives/neuralreport/ and documented the regular-Git report artifacts.
