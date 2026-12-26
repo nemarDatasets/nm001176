@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The Dry Truth: Hair-Wetting Improves Dry Electrode EEG Signal Quality",
-  "description": "This dataset contains 132 resting-state EEG recordings from 22 participants, acquired to compare signal quality across three electrode conditions: dry electrodes without preparation, dry electrodes after wetting the hair with tap water, and conventional gel electrodes. Each participant completed eyes-open and eyes-closed recordings at 500 Hz in each condition. The data support evaluation of hair-wetting as a simple way to improve dry-electrode EEG signal quality.",
-  "methods_description": "Each participant completed about 5 minutes of eyes-open and 5 minutes of eyes-closed resting-state EEG per condition, in a fixed order: dry, wet (hair wetted with tap water, no gel), then gel. Dry and wet conditions used a 32-channel ANT Neuro Waveguard touch cap. The gel condition used a 63-channel ANT Neuro Waveguard original cap. Data were sampled at 500 Hz and stored as unmodified EDF files. Electrode impedance was checked before and after each recording.",
+  "description": "This BIDS EEG dataset contains 132 resting-state EDF recordings from 22 participants, collected to compare signal quality across three electrode conditions. The conditions are dry electrodes, dry electrodes after wetting the hair with tap water, and conventional gel electrodes. Each participant completed eyes-open and eyes-closed recordings at 500 Hz in each condition. The data support evaluation of hair-wetting as a way to improve dry-electrode EEG quality.",
+  "methods_description": "Each participant completed about 5 minutes of eyes-open and 5 minutes of eyes-closed resting-state EEG per condition. The conditions were run in a fixed order: dry, wet (hair wetted with tap water, no gel), then gel. Dry and wet recordings used a 32-channel ANT Neuro Waveguard touch cap, and gel recordings used a 63-channel ANT Neuro Waveguard original cap. Data were sampled at 500 Hz and stored as unmodified EDF files. Electrode impedance was checked before and after each recording.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -82,16 +82,16 @@
       "term": "dry electrodes"
     },
     {
-      "term": "signal quality"
+      "term": "resting state"
     },
     {
-      "term": "resting state"
+      "term": "signal quality"
     },
     {
       "term": "hair wetting"
     },
     {
-      "term": "electrode impedance"
+      "term": "gel electrodes"
     }
   ],
   "related_identifiers": [
@@ -132,5 +132,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "62408ca3076613031c853314c06d46edbaecd6df28ca0663b77bfcc524628784"
+  "source_hash": "ebe96d6609e2b6efbce98d5d59658d3a55c26ca169b0f9ad0581000e02f27de3"
 }
