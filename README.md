@@ -20,6 +20,8 @@ The EDF+ annotation `BAD_ACQ_SKIP` is present in 129 of the 132 EDF files, and t
 
 The 132 EDF files are byte-identical to the 132 `*_raw.edf` files of the source release, without filtering, resampling, or channel removal. The release also holds 132 EEGLAB `.set` files (band-pass filtered between 0.5 and 45 Hz and downsampled to 250 Hz) and 264 electrode impedance JSON files; these are not included here.
 
+The source EDF files store the signals in coarse steps, one step size per file. In 96 of the 132 files the step is larger than 1 microvolt: all 44 `acq-dry` files (6.9 to 8.0), 43 of 44 `acq-wet` files (up to 8.9) and 9 of 44 `acq-gel` files (up to 7.5). This limits the resolution of small signals and differs between the electrode conditions.
+
 Each participant completed resting-state EEG recordings (approximately 5 minutes eyes-open `resteo` and 5 minutes eyes-closed `restec` per condition) across three conditions in a fixed order: dry electrodes without additional preparation (`dry`), dry electrodes after wetting the hair with tap water without conductive gel (`wet`), and conventional gel-based electrodes after drying the hair (`gel`). Electrode impedance was checked before and after each recording.
 
 ## Ethics and license
