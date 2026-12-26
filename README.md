@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001176-blue)](https://doi.org/10.82901/nemar.nm001176)
+
 # The Dry Truth: Hair-Wetting Improves Dry Electrode EEG Signal Quality
 
 ## Dataset summary
