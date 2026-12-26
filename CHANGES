@@ -1,3 +1,7 @@
+1.0.8	2026-12-26
+  - Corrected RecordingDuration in all 132 EEG sidecars to include the final sample interval (0.002 seconds). The EDF files are unchanged.
+  - Documented the duration calculation, source archive and licence evidence in the README.
+
 1.0.7	2026-12-25
   - Replaced the run numbering with the source electrode-condition labels (acq-dry, acq-wet, acq-gel) in file names and scans.tsv, matched to the source EDF files by checksum. EDF contents are unchanged.
   - Added cap model, task description and, for dry and wet recordings, the ear-linked reference to the EEG sidecars, from the associated preprint.

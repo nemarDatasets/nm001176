@@ -2,7 +2,7 @@
 
 ## Dataset summary
 
-This BIDS EEG deposit contains 132 original, unmodified EDF EEG recordings from 22 participants (`sub-01` through `sub-22`). The recordings use the `restec` and `resteo` tasks and have a sampling frequency of 500 Hz (500.0 Hz). Their total duration is 11.024167 hours (11.02 hours).
+This BIDS EEG deposit contains 132 original, unmodified EDF EEG recordings from 22 participants (`sub-01` through `sub-22`). The recordings use the `restec` and `resteo` tasks and have a sampling frequency of 500 Hz. The EDF recordings total 39,687 seconds (11.024167 hours). Each EEG sidecar reports the full duration in seconds, calculated from the number and duration of the EDF data records.
 
 The `acq-` label is the electrode condition, as named in the source filenames:
 
@@ -31,6 +31,8 @@ This dataset is released under the CC-BY-4.0 license. See [LICENSE](LICENSE).
 ## Source
 
 The source record is [The Dry Truth: Hair-Wetting Improves Dry Electrode EEG Signal Quality](https://zenodo.org/records/23602729), version 1, DOI [10.5281/zenodo.23602729](https://doi.org/10.5281/zenodo.23602729).
+
+Zenodo classifies this record as a publication. Its single archive, `DryTruth.zip`, contains the EEG recordings and impedance measurements described above. The [Zenodo record](https://zenodo.org/records/23602729) and [DataCite registration](https://api.datacite.org/dois/10.5281/zenodo.23602729) both list Creative Commons Attribution 4.0 International.
 
 The associated preprint is available at DOI [10.64898/2026.09.21.753100](https://doi.org/10.64898/2026.09.21.753100) (bioRxiv, 2026).
 
